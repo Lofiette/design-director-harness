@@ -18,10 +18,10 @@
       "license": "MIT",
       "use": "practice",
       "reason": "Separate fit from evidence, score candidates, put a check between the verdict and the action, keep a decision log, and delegate or run as a worker. Ported into DDH with the full procedure: settled bases a-d, Light/Auto/Confirm/Escalate ladder, margin rule, decision log and brief.",
-      "pin": "97092452174833435b83c8344e8e395c9614ffcf",
-      "observedBlob": "c8f75e75f24853f54f6c2ba4dcfdadbeb8b2da2a",
-      "portedOn": "2026-11-07",
-      "portNotes": "Body and references kept under the manifest dshLimits budgets; review.md split into review.md and review-brief.md to fit referenceWithWrapper."
+      "pin": "2becbb70554a6afe5db70112f69cd4eed86af6d7",
+      "observedBlob": "ba51b6c2facd47b2fd2f79fafc570d411eac25af",
+      "portedOn": "2026-12-02",
+      "portNotes": "Body and references kept under the manifest dshLimits budgets; review.md split into review.md and review-brief.md; observation rules moved to review.md; CPT log policy and delegation authorization kept from the DDH adaptation."
     },
     {
       "id": "mattpocock",
