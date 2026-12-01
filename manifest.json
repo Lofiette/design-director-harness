@@ -1,14 +1,16 @@
 {
   "name": "design-director-harness",
   "displayName": "Design Director Harness",
-  "version": "6.0.0",
+  "version": "6.1.0",
   "channel": "stable",
   "description": "Evidence-based product design, engineering decisions and recovery for Codex and DeepSeek Harness.",
   "hosts": [
     "codex",
     "dsh"
   ],
-  "optionalIntegrations": ["figma-console"],
+  "optionalIntegrations": [
+    "figma-console"
+  ],
   "defaultSkills": [
     "ddh-direct",
     "ddh-decision-audit",

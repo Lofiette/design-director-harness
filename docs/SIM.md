@@ -1,10 +1,10 @@
-# SIM · журнал улучшений DDH 6.0
+# SIM · журнал улучшений DDH 6.1
 
-SIM хранит историю попыток улучшить правило. В версии 6.0 журнал принимает синтетические примеры. Мастер-журнал пользователя ведётся в Notion. Для локальной работы не нужны учётные данные, сетевой адаптер или перенос частных записей.
+SIM хранит историю попыток улучшить правило. В версии 6.1 журнал принимает синтетические примеры. Мастер-журнал пользователя ведётся в Notion. Для локальной работы не нужны учётные данные, сетевой адаптер или перенос частных записей.
 
 ## Подключение к проекту
 
-Распакуйте полный ZIP релиза DDH 6.0 и выполните команду из его корня. Если зависимости базового установщика ещё не доступны в окружении Python, используйте окружение, указанное в [инструкции DDH](../README.md#установить-и-обновить).
+Распакуйте полный ZIP релиза DDH 6.1 и выполните команду из его корня. Если зависимости базового установщика ещё не доступны в окружении Python, используйте окружение, указанное в [инструкции DDH](../README.md#установить-и-обновить).
 
 ```powershell
 node tools/ddh.mjs install --project ./example --modules sim
@@ -36,7 +36,7 @@ node tools/ddh.mjs sim --project ./example evidence --problem SIM-001 --attempt 
 Обычная установка сама не читает историю. Команда `context` возвращает только правило из отдельно утверждённого пользователем реестра для точного сочетания модели, харнесса, проекта и версии. Без соответствующей записи результат — `{"rules":[]}`. Экспериментальные решения, включая успешные, остаются в журнале.
 
 ```powershell
-node tools/ddh.mjs sim --project ./example context --model model-a --harness work --project-name sample --version 6.0.0 --approved-rules ./approved.json
+node tools/ddh.mjs sim --project ./example context --model model-a --harness work --project-name sample --version 6.1.0 --approved-rules ./approved.json
 ```
 
 Формат внешнего реестра:
@@ -47,7 +47,7 @@ node tools/ddh.mjs sim --project ./example context --model model-a --harness wor
   "rules": [{
     "problem_id": "SIM-001",
     "rule": "Применять отмену только к задаче, названной в источнике.",
-    "environment": {"model": "model-a", "harness": "work", "project": "sample", "version": "6.0.0"}
+    "environment": {"model": "model-a", "harness": "work", "project": "sample", "version": "6.1.0"}
   }]
 }
 ```

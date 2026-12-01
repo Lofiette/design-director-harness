@@ -1,6 +1,6 @@
 # Review brief
 
-Read this at step 4 of [the review procedure](review.md), when spawning the reviewer. The reviewer starts with an empty conversation. Copy the block, fill every `<…>`, add nothing outside it; any language.
+The reviewer starts with an empty conversation. Copy the block, fill every `<…>`, add nothing outside it; any language.
 
 ```text
 ## Request
